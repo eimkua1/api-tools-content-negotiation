@@ -19,9 +19,6 @@
     },
     "config": {
         "sort-packages": true,
-        "platform": {
-            "php": "8.1.99"
-        },
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true
         }
@@ -31,8 +28,18 @@
             "module": "Laminas\\ApiTools\\ContentNegotiation"
         }
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/eimkua1/api-tools-api-problem.git"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/eimkua1/api-tools-hal.git"
+        }
+    ],
     "require": {
-        "php": "~8.1.0 || ~8.2.0 || ~8.3.0",
+        "php": "^8.1",
         "laminas-api-tools/api-tools-api-problem": "^1.6.0",
         "laminas/laminas-eventmanager": "^3.4.0",
         "laminas/laminas-filter": "^2.13.0",
@@ -42,16 +49,15 @@
         "laminas/laminas-servicemanager": "^3.8",
         "laminas/laminas-stdlib": "^3.6.1",
         "laminas/laminas-validator": "^2.15.0",
-        "laminas/laminas-view": "^2.14.0",
-        "laminas/laminas-zendframework-bridge": "^1.1"
+        "laminas/laminas-view": "^2.14.0"
     },
     "require-dev": {
         "laminas-api-tools/api-tools-hal": "^1.10",
-        "laminas/laminas-coding-standard": "~2.3.0",
-        "phpspec/prophecy-phpunit": "^2.0.1",
-        "phpunit/phpunit": "^9.5.27",
-        "psalm/plugin-phpunit": "^0.16.1",
-        "vimeo/psalm": "^4.30"
+        "laminas/laminas-coding-standard": "^3.1",
+        "phpspec/prophecy-phpunit": "^2.4",
+        "phpunit/phpunit": "^9.6",
+        "psalm/plugin-phpunit": "^0.19",
+        "vimeo/psalm": "^6.13"
     },
     "autoload": {
         "psr-4": {
